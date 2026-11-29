@@ -8,6 +8,7 @@ from subprocess import CompletedProcess
 from pathlib import Path
 from typing import Any
 from email.utils import parseaddr
+from importlib.metadata import PackageNotFoundError, version
 
 from .case import initialize_case, load_case
 from .db import connect_db, initialize_schema, record_error
@@ -174,8 +175,12 @@ def _ingest_eml(conn, case_dir: Path, path: Path, config: dict[str, Any], parent
 
 
 def _ingest_msg(conn, case_dir: Path, path: Path, config: dict[str, Any]) -> bool:
+    try:
+        parser_version = version("extract-msg")
+    except PackageNotFoundError:
+        parser_version = None
     source_id = _insert_source(conn, case_dir, path=path, source_type="MSG", parent_source_id=None,
-                               parser_name="extract-msg", parser_version="0.55.0")
+                               parser_name="extract-msg", parser_version=parser_version)
     parse_path = _source_canonical_path(conn, source_id, path)
     parsed, derived = parse_msg(parse_path, config)
     derived_dir = case_dir / "extracted" / "derived-msg"
