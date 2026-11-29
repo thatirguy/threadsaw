@@ -21,31 +21,31 @@
   "components": [
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/opencv-python-headless@5.0.0.93",
+      "bom-ref": "pkg:pypi/opencv-python-headless@5.1.0.95",
       "name": "opencv-python-headless",
-      "version": "5.0.0.93",
+      "version": "5.1.0.95",
       "scope": "required",
-      "purl": "pkg:pypi/opencv-python-headless@5.0.0.93",
+      "purl": "pkg:pypi/opencv-python-headless@5.1.0.95",
       "licenses": [{"expression": "MIT AND Apache-2.0 AND LGPL-2.1-or-later"}],
       "properties": [{"name": "threadsaw:notice", "value": "The wrapper is MIT, OpenCV is Apache-2.0, and wheel-bundled third-party components have additional terms including FFmpeg LGPL-2.1."}]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/pypdfium2@5.11.0",
+      "bom-ref": "pkg:pypi/pypdfium2@5.15.2",
       "name": "pypdfium2",
-      "version": "5.11.0",
+      "version": "5.15.2",
       "scope": "required",
-      "purl": "pkg:pypi/pypdfium2@5.11.0",
+      "purl": "pkg:pypi/pypdfium2@5.15.2",
       "licenses": [{"expression": "Apache-2.0 OR BSD-3-Clause"}],
       "properties": [{"name": "threadsaw:notice", "value": "Includes PDFium and its third-party notices; preserve notices from the installed distribution."}]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/extract-msg@0.55.0",
+      "bom-ref": "pkg:pypi/extract-msg@0.58.3",
       "name": "extract-msg",
-      "version": "0.55.0",
+      "version": "0.58.3",
       "scope": "optional",
-      "purl": "pkg:pypi/extract-msg@0.55.0",
+      "purl": "pkg:pypi/extract-msg@0.58.3",
       "licenses": [{"license": {"id": "GPL-3.0-or-later"}}],
       "properties": [{"name": "threadsaw:feature", "value": "Optional MSG ingestion; excluded from the default published container build because of GPL distribution considerations."}]
     },
@@ -68,7 +68,7 @@
     }
   ],
   "dependencies": [
-    {"ref": "pkg:pypi/threadsaw@1.3.0", "dependsOn": ["pkg:pypi/opencv-python-headless@5.0.0.93", "pkg:pypi/pypdfium2@5.11.0", "pkg:generic/libpst", "threadsaw:public-suffix-list-snapshot"]},
-    {"ref": "pkg:pypi/extract-msg@0.55.0", "dependsOn": []}
+    {"ref": "pkg:pypi/threadsaw@1.3.0", "dependsOn": ["pkg:pypi/opencv-python-headless@5.1.0.95", "pkg:pypi/pypdfium2@5.15.2", "pkg:generic/libpst", "threadsaw:public-suffix-list-snapshot"]},
+    {"ref": "pkg:pypi/extract-msg@0.58.3", "dependsOn": []}
   ]
 }

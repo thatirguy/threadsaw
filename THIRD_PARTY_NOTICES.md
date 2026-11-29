@@ -13,4 +13,4 @@ Review the applicable licenses before redistributing a container, installer, or 
 
 ## Distribution note for MSG support
 
-`extract-msg==0.55.0` is GPL-licensed. It is not installed by the default Threadsaw 1.3.0 container build. It remains available as the optional `msg` extra and through `THREADSAW_INSTALL_MSG=1`. Distributors enabling it must preserve its license and comply with applicable GPL obligations. The final built image should be scanned to capture its full transitive dependency and license set.
+`extract-msg==0.58.3` is GPL-licensed. It is not installed by the default Threadsaw 1.3.0 container build. It remains available as the optional `msg` extra and through `THREADSAW_INSTALL_MSG=1`. Distributors enabling it must preserve its license and comply with applicable GPL obligations. The final built image should be scanned to capture its full transitive dependency and license set.
