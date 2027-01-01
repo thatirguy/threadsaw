@@ -30,7 +30,7 @@ Issues = "https://github.com/thatirguy/threadsaw/issues"
 Source = "https://github.com/thatirguy/threadsaw"
 
 [project.optional-dependencies]
-msg = ["extract-msg==0.58.3"]
+msg = ["extract-msg==0.60.1"]
 dev = ["pytest==9.2.0", "build==1.6.1"]
 
 [project.scripts]
