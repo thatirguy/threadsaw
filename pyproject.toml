@@ -21,7 +21,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Topic :: Security",
 ]
-dependencies = ["opencv-python-headless==5.1.0.95", "pypdfium2==5.15.2"]
+dependencies = ["opencv-python-headless==5.1.0.95", "pypdfium2==5.16.1"]
 
 [project.urls]
 Homepage = "https://github.com/thatirguy/threadsaw"
